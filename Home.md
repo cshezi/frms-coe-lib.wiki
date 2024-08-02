@@ -1,2 +1,2 @@
 # Getting Started
-### ### Developer's Guide 
+### Developer's Guide 
